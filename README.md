@@ -57,6 +57,7 @@ A proposta e os pontos a desenvolver estão em [docs/07-trabalho-futuro.md](docs
 | docs/05-extracao-de-dados.md | Processo e campos de extração do Parsifal |
 | docs/06-resultados-e-limitacoes.md | Síntese dos nove estudos e principais resultados |
 | docs/07-trabalho-futuro.md | Preparação da futura componente prática |
+| docs/08-componente-pratica.md | Implementação do protótipo, cenários de ataque, resultados experimentais e vídeo de demonstração |
 | data/parsifal/data-extraction.csv | Exportação dos dados de extração |
 | references/references.md | Referências bibliográficas |
 
