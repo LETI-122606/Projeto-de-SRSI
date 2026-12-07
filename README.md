@@ -60,6 +60,12 @@ A proposta e os pontos a desenvolver estão em [docs/07-trabalho-futuro.md](docs
 | data/parsifal/data-extraction.csv | Exportação dos dados de extração |
 | references/references.md | Referências bibliográficas |
 
-## Nota sobre o âmbito
+---
 
-Este repositório documenta a revisão da literatura e os dados extraídos. A implementação experimental própria ainda não foi realizada nesta fase; está prevista como componente prática futura e é enquadrada em [docs/07-trabalho-futuro.md](docs/07-trabalho-futuro.md). As conclusões atuais dizem respeito aos nove estudos analisados e às condições experimentais descritas pelos respetivos autores.
+## Componente Prática
+
+A implementação do protótipo experimental, os registos das 144 execuções e a demonstração em vídeo encontram-se disponíveis nos seguintes recursos:
+
+* **Vídeo de Apresentação e Demonstração (YouTube):** (https://www.youtube.com/watch?v=ofkLv6B-ajU)
+* **Arquivo do Projeto (Código, Testes e Resultados):** [`SRSI-Componente-Pratica.zip`](./SRSI-Componente-Pratica.zip)
+* **Resumo Técnico e Resultados:** [`docs/08-componente-pratica.md`](./docs/08-componente-pratica.md)
